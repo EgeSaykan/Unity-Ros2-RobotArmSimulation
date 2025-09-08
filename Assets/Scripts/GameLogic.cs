@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 
 public class GameLogic : MonoBehaviour
 {
@@ -13,6 +14,13 @@ public class GameLogic : MonoBehaviour
 
     void Update()
     {
+        // Check for R key press to manually teleport
+        Keyboard keyboard = Keyboard.current;
+        if (keyboard != null && keyboard.rKey.isPressed)
+        {
+            TeleportCubeAndGoal();
+        }
+
         if (IsCubeInGoal())
         {
             TeleportCubeAndGoal();
