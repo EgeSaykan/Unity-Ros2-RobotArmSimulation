@@ -25,9 +25,10 @@ public class RoboticArmController : MonoBehaviour
         {
             var armJoint2Euler = armJoint2.eulerAngles;
             var armJoint1Euler = armJoint1.eulerAngles;
-            armJoint2.eulerAngles = new Vector3(0, armJoint2Euler.y, armJoint2Euler.z);
-            armJoint1.eulerAngles = new Vector3(0, armJoint1Euler.y, armJoint1Euler.z);
+            armJoint2.eulerAngles = new Vector3(0, 0, 0);
+            armJoint1.eulerAngles = new Vector3(0, 0, 0);
             arm2x = 0f;
+            arm1x = 0f;
         }
 
         // Rotate base around Y axis (hemisphere movement)
